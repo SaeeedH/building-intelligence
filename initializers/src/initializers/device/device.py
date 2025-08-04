@@ -4,6 +4,7 @@ This module defines the `DeviceType` Enum and the `DeviceHelper` class.
 `DeviceType` enumerates various types of devices supported by the system,
 while `DeviceHelper` provides static utility methods for querying and
 manipulating lists of device dictionaries based on their type.
+#########
 """
 
 from enum import Enum
